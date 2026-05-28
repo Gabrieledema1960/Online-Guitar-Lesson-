@@ -1,0 +1,6 @@
+{
+  "name": "Guitar Lessons",
+  "description": "An app to sell online guitar lessons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
